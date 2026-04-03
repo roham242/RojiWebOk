@@ -1,0 +1,89 @@
+/* Configuramos la tipografía moderna directamente */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap');
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  text-align: center; /* Centra textos y elementos */
+  background-color: #f0f2f5;
+  color: #333;
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+  margin-top: 20px;
+}
+
+/* --- Los Cubos de Navegación --- */
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+nav ul li a {
+  display: block;
+  text-decoration: none;
+  color: #222;
+  font-weight: 600;
+  padding: 15px 20px;
+  border: 2px solid #222; /* El borde del cubo */
+  border-radius: 12px;    /* Redondeado moderno */
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: #222;
+  color: white;
+}
+
+/* --- Secciones Centradas --- */
+section {
+  padding: 50px 20px;
+  max-width: 800px;
+  margin: 0 auto; /* Centra el bloque en la pantalla */
+}
+
+.tarjeta {
+  background: white;
+  margin: 20px 0;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* Formulario */
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 0 auto;
+  gap: 10px;
+}
+
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 12px;
+  background: #222;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #222;
+}
